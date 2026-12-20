@@ -11,7 +11,6 @@ export class Skill extends TimestampEntity {
     @Column()
     designation!: string;
  
-    //didn't understand this line
     @ManyToMany(() => Cv, (cv) => cv.skills)
     cvs!: Cv[];
 }

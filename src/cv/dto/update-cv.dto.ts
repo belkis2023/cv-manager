@@ -3,4 +3,3 @@ import { CreateCvDto } from './create-cv.dto';
 
 export class UpdateCvDto extends PartialType(CreateCvDto) {}
 
-//wtf do these do?

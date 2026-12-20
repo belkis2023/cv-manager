@@ -1,7 +1,6 @@
 import { NotFoundException } from '@nestjs/common'
 import { DeepPartial, FindOptionsWhere, ObjectLiteral, Repository } from 'typeorm';
 
-//efhemmmm
 
 export abstract class CrudService<T extends ObjectLiteral & { id: number }> {
 

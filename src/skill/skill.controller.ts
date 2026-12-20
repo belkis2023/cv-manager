@@ -20,7 +20,6 @@ export class SkillController {
   @Get(':id')
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.skillService.findOne(id);
-    //alech kenet (+id)
   }
 
   @Patch(':id')

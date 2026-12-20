@@ -49,7 +49,6 @@ async function bootstrap() {
             cin: String(randNumber({ min: 10000000, max: 99999999 })),
             job: randJobTitle(),
             user: users[i % users.length],
-            //the fuck???
             skills: [...skills].sort(() => Math.random() - 0.5).slice(0, randNumber({ min: 2, max: 4 })),
         });
         await cvRepository.save(cv);
