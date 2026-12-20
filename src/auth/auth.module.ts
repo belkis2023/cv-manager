@@ -11,7 +11,6 @@ import { LocalStrategy } from './strategies/local.strategy';
 
 @Module({
 
-  //the fuck does this do?
   imports: [
     TypeOrmModule.forFeature([User]), 
     PassportModule,

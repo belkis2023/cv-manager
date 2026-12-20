@@ -28,11 +28,11 @@ export class Cv extends TimestampEntity {
     path?: string;
 
     @ManyToMany(() => Skill, (skill) => skill.cvs)
-    @JoinTable() //what's this
+    @JoinTable() 
     skills!: Skill[];
 
 
-    //what's cascade
+   
 /*     @ManyToOne(() => User, (user) => user.cvs, { nullable: true, onDelete: 'CASCADE'})
     user!: User;  */   
 

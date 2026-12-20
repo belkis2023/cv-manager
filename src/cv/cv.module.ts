@@ -6,7 +6,6 @@ import { Cv } from './entities/cv.entity';
 import { Skill } from '../skill/entities/skill.entity';
 
 @Module({
-  //what's this doingg
   imports: [TypeOrmModule.forFeature([Cv, Skill])],
   controllers: [CvController],
   providers: [CvService],

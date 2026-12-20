@@ -7,7 +7,7 @@ export class CreateCvDto {
     @IsString() @IsNotEmpty()
     firstname!: string;
 
-    @IsInt() @Min(15) @Max(100)//ye5i les limitations hethom fl enonce?
+    @IsInt() @Min(15) @Max(100)
     age!: number;
 
     @IsString() @Length(8, 8)
@@ -16,7 +16,6 @@ export class CreateCvDto {
     @IsString() @IsNotEmpty()
     job!: string;
 
-    //expres enou optional 9bal string?
     @IsOptional() @IsString()
     path?: string;
 
